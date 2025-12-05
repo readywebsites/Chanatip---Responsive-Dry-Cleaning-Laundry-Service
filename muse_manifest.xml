@@ -1,0 +1,239 @@
+<manifest alg="2" build="2017.0.1.363" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster" exportTarget="other" domain="ww.com" resolutions="1x" timestamp="1519910304110">
+  <folder name="css">
+    <file name="site_global.css" crc="4291341564"/>
+    <file name="master_a-master.css" crc="354529842" ref="services:sample-news:gallery:index:news:about:contact"/>
+    <file name="nomq_preview_master_a-master.css" crc="421403293" ref="services:sample-news:gallery:index:news:about:contact"/>
+    <file name="services.css" crc="4054365443" ref="services"/>
+    <file name="nomq_services.css" crc="146748474" ref="services"/>
+    <file name="iefonts_services.css" crc="173181809" ref="services"/>
+    <file name="sample-news.css" crc="241389466" ref="sample-news"/>
+    <file name="nomq_sample-news.css" crc="3884693395" ref="sample-news"/>
+    <file name="iefonts_sample-news.css" crc="173181809" ref="sample-news"/>
+    <file name="gallery.css" crc="4224275167" ref="gallery"/>
+    <file name="nomq_gallery.css" crc="511976198" ref="gallery"/>
+    <file name="iefonts_gallery.css" crc="173181809" ref="gallery"/>
+    <file name="index.css" crc="4037744342" ref="index"/>
+    <file name="nomq_index.css" crc="4036227147" ref="index"/>
+    <file name="iefonts_index.css" crc="173181809" ref="index"/>
+    <file name="news.css" crc="3773687831" ref="news"/>
+    <file name="nomq_news.css" crc="470309698" ref="news"/>
+    <file name="iefonts_news.css" crc="173181809" ref="news"/>
+    <file name="about.css" crc="439380918" ref="about"/>
+    <file name="nomq_about.css" crc="514779719" ref="about"/>
+    <file name="iefonts_about.css" crc="173181809" ref="about"/>
+    <file name="contact.css" crc="4049197406" ref="contact"/>
+    <file name="nomq_contact.css" crc="255783660" ref="contact"/>
+    <file name="iefonts_contact.css" crc="173181809" ref="contact"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="museutils.js" crc="4148063285" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="whatinput.js" crc="86476730" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="museconfig.js" crc="172512987" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="jquery.musemenu.js" crc="3765830709" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="4001026563" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="jquery.watch.js" crc="437028206" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="webpro.js" crc="3986320349" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="musewpslideshow.js" crc="405464237" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="jquery.museoverlay.js" crc="305414130" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="touchswipe.js" crc="221459597" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="jquery.scrolleffects.js" crc="3801019579" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="html5shiv.js" crc="4241844378" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="jquery.museresponsive.js" crc="3991890305" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="require.js" crc="4159430777" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="form_check.php" crc="303648844" ref="contact"/>
+    <file name="form_throttle.php" crc="236764551" ref="contact"/>
+    <file name="form_process.php" crc="4272079531" ref="contact"/>
+    <file name="form-u121193.php" crc="263934725" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="blank.gif" crc="4208392903" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="facebook.png" crc="3799682579" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="twitter.png" crc="3772595727" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="vimeo.png" crc="4234665300" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="youtube.png" crc="294869053" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="instagram.png" crc="223479541" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="google-.png" crc="3783593150" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="logo-header.png" crc="389658893" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="header-phone.png" crc="3859158468" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="header-email.png" crc="326563288" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="header-address.png" crc="3890100572" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="header-image.jpg" crc="113072130" ref="index"/>
+    <file name="image-slider 1.jpg" crc="272487548" ref="index"/>
+    <file name="image-slider 2.jpg" crc="229917086" ref="index"/>
+    <file name="image-slider 3.jpg" crc="3901772925" ref="index"/>
+    <file name="dry clean.jpg" crc="373964163" ref="index"/>
+    <file name="dry clean-u107369-r-fr.png" crc="116955995" ref="index"/>
+    <file name="wash dry fold.jpg" crc="4854722" ref="index"/>
+    <file name="wash dry fold-u107370-r-fr.png" crc="116955995" ref="index"/>
+    <file name="ironing.jpg" crc="395279770" ref="index"/>
+    <file name="ironing-u107371-r-fr.png" crc="116955995" ref="index"/>
+    <file name="free pick up.jpg" crc="3820476878" ref="index"/>
+    <file name="free pick up-u107372-r-fr.png" crc="116955995" ref="index"/>
+    <file name="clock.png" crc="157194904" seo="true" ref="index"/>
+    <file name="date.png" crc="502235094" seo="true" ref="index"/>
+    <file name="clothes.png" crc="3920376003" ref="index:about:services:gallery:news:contact"/>
+    <file name="about-1.jpg" crc="4016320959" ref="index:about"/>
+    <file name="about-2.jpg" crc="269956951" ref="index:about"/>
+    <file name="about-3.jpg" crc="4259230731" ref="index:about"/>
+    <file name="services-1.png" crc="257465725" seo="true" ref="index:about"/>
+    <file name="services-2.png" crc="4051752930" seo="true" ref="index:about"/>
+    <file name="services-3.png" crc="4146455802" seo="true" ref="index:about"/>
+    <file name="services-4.png" crc="498284273" seo="true" ref="index:about"/>
+    <file name="services-5.png" crc="4188449913" seo="true" ref="index:about"/>
+    <file name="services-6.png" crc="4207545248" seo="true" ref="index:about"/>
+    <file name="background-1.jpg" crc="3903017961" ref="index:about"/>
+    <file name="image.jpg" crc="528498719" seo="true" ref="index:about"/>
+    <file name="service-1.jpg" crc="4171996831" ref="index:services"/>
+    <file name="service-2.jpg" crc="3882924145" ref="index:services"/>
+    <file name="service-3.jpg" crc="4044078092" ref="index:services"/>
+    <file name="service-4.jpg" crc="3901683225" ref="index:services"/>
+    <file name="service-5.jpg" crc="46681933" ref="index:services"/>
+    <file name="service-6.jpg" crc="424119147" ref="index:services"/>
+    <file name="gallery-1389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-2389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-3389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-4389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-5389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-6389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-7389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-8389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-9389x302.jpg" crc="4175434249" seo="true" ref="index"/>
+    <file name="gallery-1.jpg" crc="482065427" seo="true" ref="index:gallery"/>
+    <file name="gallery-2.jpg" crc="119985070" seo="true" ref="index:gallery"/>
+    <file name="gallery-3.jpg" crc="4171111774" seo="true" ref="index:gallery"/>
+    <file name="gallery-4.jpg" crc="3869505863" seo="true" ref="index:gallery"/>
+    <file name="gallery-5.jpg" crc="91781882" seo="true" ref="index:gallery"/>
+    <file name="gallery-6.jpg" crc="4041918380" seo="true" ref="index:gallery"/>
+    <file name="gallery-7.jpg" crc="17451744" seo="true" ref="index:gallery"/>
+    <file name="gallery-8.jpg" crc="378946088" seo="true" ref="index:gallery"/>
+    <file name="gallery-9.jpg" crc="4121764980" seo="true" ref="index:gallery"/>
+    <file name="loading.gif" crc="3815509949" ref="index:gallery"/>
+    <file name="team-1.jpg" crc="4224655685" ref="index:about"/>
+    <file name="facebook-1.png" crc="3909010546" ref="index:about"/>
+    <file name="pinterest.png" crc="4115342223" ref="index:about"/>
+    <file name="instagram-1.png" crc="480710662" ref="index:about"/>
+    <file name="youtube-1.png" crc="3805226115" ref="index:about"/>
+    <file name="team-2.jpg" crc="402846118" ref="index:about"/>
+    <file name="team-3.jpg" crc="4273500264" ref="index:about"/>
+    <file name="team-4.jpg" crc="3778455382" ref="index:about"/>
+    <file name="happy clients.png" crc="88307619" seo="true" ref="index:about"/>
+    <file name="people like us.png" crc="419720155" seo="true" ref="index:about"/>
+    <file name="year of experiences.png" crc="171730380" seo="true" ref="index:about"/>
+    <file name="awesome services.png" crc="252406520" seo="true" ref="index:about"/>
+    <file name="customer-1.jpg" crc="4184379601" ref="index:about"/>
+    <file name="customer-2.jpg" crc="365387393" ref="index:about"/>
+    <file name="customer-3.jpg" crc="3949780439" ref="index:about"/>
+    <file name="back_02.png" crc="79149005" ref="index:about"/>
+    <file name="next_02.png" crc="516890987" ref="index:about"/>
+    <file name="background-2.jpg" crc="204585623" ref="index:services"/>
+    <file name="home-news-1.jpg" crc="3880615511" ref="index"/>
+    <file name="home-news-2.jpg" crc="515708720" ref="index"/>
+    <file name="logo-footer.png" crc="14061374" seo="true" ref="index:about:services:gallery:news:contact:sample-news"/>
+    <file name="footer-address.png" crc="3890100572" ref="index"/>
+    <file name="footer-phone.png" crc="3859158468" ref="index"/>
+    <file name="footer-time.png" crc="470405591" ref="index"/>
+    <file name="background-1-u107551-fr.jpg" crc="529861250" ref="index:about"/>
+    <file name="gallery-1-crop-u107672.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-2-crop-u127738.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-3-crop-u127791.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-4-crop-u127844.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-5-crop-u127897.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-6-crop-u127950.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-7-crop-u128003.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-8-crop-u128056.jpg" crc="4185673840" ref="index"/>
+    <file name="gallery-9-crop-u128109.jpg" crc="4185673840" ref="index"/>
+    <file name="normal menu.png" crc="4188283878" ref="index"/>
+    <file name="active menu.png" crc="4077051215" ref="index"/>
+    <file name="about-1-u107560-fr.jpg" crc="117166919" ref="index:about"/>
+    <file name="about-2-u107561-fr.jpg" crc="117166919" ref="index:about"/>
+    <file name="about-3-u107562-fr.jpg" crc="117166919" ref="index:about"/>
+    <file name="background-1-u107551-fr2.jpg" crc="158882434" ref="index:about"/>
+    <file name="image250x320.jpg" crc="4218477201" seo="true" ref="index"/>
+    <file name="service-1-u107566-fr.jpg" crc="416432206" ref="index:services"/>
+    <file name="service-2-u107568-fr.jpg" crc="416432206" ref="index:services"/>
+    <file name="service-3-u107570-fr.jpg" crc="416432206" ref="index:services"/>
+    <file name="service-4-u107567-fr.jpg" crc="416432206" ref="index:services"/>
+    <file name="service-5-u107569-fr.jpg" crc="416432206" ref="index:services"/>
+    <file name="service-6-u107571-fr.jpg" crc="416432206" ref="index:services"/>
+    <file name="gallery-1193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-2193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-3193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-4193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-5193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-6193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-7193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-8193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-9193x150.jpg" crc="3995914103" seo="true" ref="index"/>
+    <file name="gallery-1556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-2556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-3556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-4556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-5556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-6556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-7556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-8556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="gallery-9556x433.jpg" crc="500262602" seo="true" ref="index"/>
+    <file name="header-image-u125013-fr.jpg" crc="92684360" ref="index"/>
+    <file name="gallery-1-crop-u1076722.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-2-crop-u1277382.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-3-crop-u1277912.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-4-crop-u1278442.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-5-crop-u1278972.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-6-crop-u1279502.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-7-crop-u1280032.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-8-crop-u1280562.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-9-crop-u1281092.jpg" crc="3872031277" ref="index"/>
+    <file name="gallery-1278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-2278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-3278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-4278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-5278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-6278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-7278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-8278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="gallery-9278x216.jpg" crc="368369184" seo="true" ref="index"/>
+    <file name="image-header-1.jpg" crc="260385030" ref="about:services:gallery:news:contact:sample-news"/>
+    <file name="image-header-1-u112922-fr.jpg" crc="338442794" ref="about:services:gallery:news:contact:sample-news"/>
+    <file name="image-header-1-u112922-fr2.jpg" crc="3996200514" ref="about:services:gallery:news:contact:sample-news"/>
+    <file name="image-header-1-u112922-fr3.jpg" crc="4128511973" ref="about:services:gallery:news:contact:sample-news"/>
+    <file name="gallery-1-crop-u126905.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-2-crop-u128227.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-3-crop-u128280.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-4-crop-u128333.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-5-crop-u128386.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-6-crop-u128439.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-7-crop-u128492.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-8-crop-u128545.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-9-crop-u128598.jpg" crc="4185673840" ref="gallery"/>
+    <file name="gallery-1-crop-u1269052.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-2-crop-u1282272.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-3-crop-u1282802.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-4-crop-u1283332.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-5-crop-u1283862.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-6-crop-u1284392.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-7-crop-u1284922.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-8-crop-u1285452.jpg" crc="3872031277" ref="gallery"/>
+    <file name="gallery-9-crop-u1285982.jpg" crc="3872031277" ref="gallery"/>
+    <file name="news-1.jpg" crc="3799459748" ref="news"/>
+    <file name="news-2.jpg" crc="475185930" ref="news"/>
+    <file name="news-3.jpg" crc="4002962496" ref="news"/>
+    <file name="news-4.jpg" crc="192999447" ref="news"/>
+    <file name="news-5.jpg" crc="4293333711" ref="news"/>
+    <file name="news-6.jpg" crc="424002196" ref="news"/>
+    <file name="sample news-1.jpg" crc="148765301" ref="sample-news"/>
+    <file name="sample news-2.jpg" crc="3850056356" ref="sample-news"/>
+    <file name="sample news-3.jpg" crc="241959606" ref="sample-news"/>
+    <file name="author-1.jpg" crc="45521096" ref="sample-news"/>
+    <file name="sample news-1-u121808-fr.jpg" crc="117166919" ref="sample-news"/>
+    <file name="sample news-2-u121842-fr.jpg" crc="117166919" ref="sample-news"/>
+    <file name="sample news-3-u121935-fr.jpg" crc="117166919" ref="sample-news"/>
+  </folder>
+  <file name="index.html" crc="299003871" seo="true" mt="1519910237777" redirect="true"/>
+  <file name="about.html" crc="195844005" seo="true" mt="1519910237777" redirect="true"/>
+  <file name="services.html" crc="3984236619" seo="true" mt="1519910237777" redirect="true"/>
+  <file name="gallery.html" crc="56758930" seo="true" mt="1519910237777" redirect="true"/>
+  <file name="news.html" crc="504720296" seo="true" mt="1519910237777" redirect="true"/>
+  <file name="contact.html" crc="3802140206" seo="true" mt="1519910237777" redirect="true"/>
+  <file name="sample-news.html" crc="4120608775" seo="true" mt="1519910237777" redirect="true"/>
+</manifest>
